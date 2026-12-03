@@ -5,6 +5,6 @@ description = "Problem Solving"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
-    "black>=25.1.0",
+    "black>=26.10.1",
     "pre-commit>=4.2.0",
 ]
